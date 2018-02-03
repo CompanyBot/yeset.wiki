@@ -92,7 +92,7 @@ function create_config( )
 		"fun",
 
 	},
-    sudo_users = {349448573},
+    sudo_users = {189468140},
     admins = {},
     disabled_channels = {},
     moderation = {data = './data/moderation.json'},
